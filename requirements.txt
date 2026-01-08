@@ -1,0 +1,4 @@
+Node.js >= 18
+NPM >= 9
+Cypress ^13
+Sistema Operacional: Windows / Linux / Mac
